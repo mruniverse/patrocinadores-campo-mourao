@@ -74,7 +74,6 @@ main{padding-bottom:8px}
 }
 .endereco,.tel{margin:8px 0 0;text-wrap:pretty;overflow-wrap:anywhere}
 .linha-extra{margin:2px 0 0;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
-.pendente{color:var(--muted);font-style:italic}
 .acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;
@@ -112,7 +111,6 @@ footer{margin:24px 0 32px;font-size:13px;color:var(--muted)}
   .card,.qr-sec,.contrib{break-inside:avoid;page-break-inside:avoid;border-color:#999999}
   .card{background:#ffffff}
   .qr-sec,.contrib{background:#ffffff}
-  .pendente{color:#555555}
   .obs{border-color:#999999}
   .muted,.sub,.segmento,.linha-extra,footer{color:#333333}
 }
@@ -164,9 +162,9 @@ const MSG_WA = "Olá! Vi o contato de vocês no Guia de Patrocinadores de Campo 
 
 const PATROCINADORES = [
   {ordem:1, logo:"logos/cerne.jpg", nome:"Cerne Espetaria", segmento:"Espetaria · parrilla argentina", observacao:"Inauguração em breve", endereco:"Av. Capitão Índio Bandeira, 741 – Sala 104 – Centro, Campo Mourão – PR", maps_query:"Av. Capitão Índio Bandeira, 741, Centro, Campo Mourão - PR", maps_url:null, whatsapp:"5544991054986", telefone_exibicao:"(44) 99105-4986", telefone_extra:null, fixo:null, instagram:"cerne.espetaria", site:null},
-  {ordem:2, logo:"logos/eder.jpg", nome:"Éder Barbearia", segmento:"Barbearia", observacao:null, endereco:"Jardim Gutierres, Campo Mourão – PR [completar rua e número]", maps_query:null, maps_url:"https://maps.google.com/?cid=3637337308840226925", whatsapp:"5544998791560", telefone_exibicao:"(44) 99879-1560", telefone_extra:null, fixo:null, instagram:null, site:null},
+  {ordem:2, logo:"logos/eder.jpg", nome:"Éder Barbearia", segmento:"Barbearia", observacao:null, endereco:"Jardim Gutierres, Campo Mourão – PR", maps_query:null, maps_url:"https://maps.google.com/?cid=3637337308840226925", whatsapp:"5544998791560", telefone_exibicao:"(44) 99879-1560", telefone_extra:null, fixo:null, instagram:null, site:null},
   {ordem:3, logo:"logos/geofarm.jpg", nome:"Geofarm Consultoria Ambiental", segmento:"Consultoria ambiental e imóveis rurais", observacao:null, endereco:"Av. Afonso Botelho, 516 – Centro, Campo Mourão – PR", maps_query:"Geofarm Consultoria Ambiental, Av. Afonso Botelho, 516, Campo Mourão - PR", maps_url:null, whatsapp:"5544999056568", telefone_exibicao:"(44) 99905-6568", telefone_extra:"(44) 99139-9222", fixo:null, instagram:"geofarm.engenharia", site:"https://geofarm.eng.br/"},
-  {ordem:4, logo:"logos/emanart.jpg", nome:"EA Emanart Personalizados", segmento:"Personalizados e brindes", observacao:null, endereco:"Campo Mourão – PR [completar rua e número]", maps_query:null, maps_url:null, whatsapp:null, telefone_exibicao:"[preencher]", telefone_extra:null, fixo:null, instagram:"emanartpersonalizados", site:null},
+  {ordem:4, logo:"logos/emanart.jpg", nome:"EA Emanart Personalizados", segmento:"Personalizados e brindes", observacao:null, endereco:null, maps_query:null, maps_url:null, whatsapp:null, telefone_exibicao:null, telefone_extra:null, fixo:null, instagram:"emanartpersonalizados", site:null},
   {ordem:5, logo:"logos/tomadon.jpg", nome:"Advocacia Tomadon", segmento:"Aposentadorias e benefícios do INSS", observacao:"Atende em Campo Mourão e Peabiru", endereco:"Rua Pitanga, 776 – Centro, Campo Mourão – PR", maps_query:"Advocacia Tomadon, Rua Pitanga, 776, Campo Mourão - PR", maps_url:null, whatsapp:"5544998189598", telefone_exibicao:"(44) 99818-9598", telefone_extra:null, fixo:null, instagram:"advocacia_tomadon", site:null},
   {ordem:6, logo:"logos/99oticas.jpg", nome:"99 Óticas Preço Único", segmento:"Ótica — armações e óculos de sol por R$ 99", observacao:null, endereco:"Av. Manoel Mendes de Camargo, 1187 – Sala C – Centro, Campo Mourão – PR", maps_query:"99 Óticas Campo Mourão, Av. Manoel Mendes de Camargo, 1187, Campo Mourão - PR", maps_url:null, whatsapp:"5544997067523", telefone_exibicao:"(44) 99706-7523", telefone_extra:null, fixo:null, instagram:"99oticascampomourao", site:null},
   {ordem:7, logo:"logos/campohouse.jpg", nome:"CampoHouse Imóveis", segmento:"Imobiliária · CRECI J-10349", observacao:"Atendimento com Sidinei", endereco:"Av. Presidente Kennedy, 579 – Sala 08 – Jardim Lar Paraná, Campo Mourão – PR", maps_query:"Av. Presidente Kennedy, 579, Jardim Lar Paraná, Campo Mourão - PR", maps_url:null, whatsapp:"5544988277062", telefone_exibicao:"(44) 98827-7062", telefone_extra:null, fixo:"(44) 3202-0110", instagram:"campohouseimoveis", site:null},
@@ -188,8 +186,9 @@ function semQuebra(s){
   // evita linhas que começam com "– PR" ou "C – Centro"
   return String(s).replace(/ – PR\b/g, '\u00a0–\u00a0PR').replace(/Sala (\w+)/g, 'Sala\u00a0$1');
 }
+// Campo sem informação não aparece: remove qualquer "[...]" que sobrar nos dados.
 function comPendente(s){
-  return esc(semQuebra(s)).replace(/\[[^\]]+\]/g, m => '<span class="pendente">' + m + '</span>');
+  return esc(semQuebra(semColchetes(s)));
 }
 function soDigitos(s){ return String(s || '').replace(/\D/g, ''); }
 function slug(s){
@@ -262,11 +261,11 @@ function cartao(p){
       <p class="segmento">${comPendente(p.segmento)}</p>
     </div>
   </div>
-  ${p.observacao ? `<p class="obs">${comPendente(p.observacao)}</p>` : ''}
-  ${p.endereco ? `<p class="endereco">${comPendente(p.endereco)}</p>` : ''}
-  ${p.telefone_exibicao ? `<p class="tel">${p.whatsapp ? 'WhatsApp/telefone: ' : 'Telefone: '}${comPendente(p.telefone_exibicao)}</p>` : ''}
-  ${p.telefone_extra ? `<p class="linha-extra">Outro: ${comPendente(p.telefone_extra)}</p>` : ''}
-  ${p.fixo ? `<p class="linha-extra">Fixo: ${comPendente(p.fixo)}</p>` : ''}
+  ${semColchetes(p.observacao) ? `<p class="obs">${comPendente(p.observacao)}</p>` : ''}
+  ${semColchetes(p.endereco) ? `<p class="endereco">${comPendente(p.endereco)}</p>` : ''}
+  ${semColchetes(p.telefone_exibicao) ? `<p class="tel">${p.whatsapp ? 'WhatsApp/telefone: ' : 'Telefone: '}${comPendente(p.telefone_exibicao)}</p>` : ''}
+  ${semColchetes(p.telefone_extra) ? `<p class="linha-extra">Outro: ${comPendente(p.telefone_extra)}</p>` : ''}
+  ${semColchetes(p.fixo) ? `<p class="linha-extra">Fixo: ${comPendente(p.fixo)}</p>` : ''}
   ${acoes ? `<div class="acoes">${acoes}</div>` : ''}
 </article>`;
 }
