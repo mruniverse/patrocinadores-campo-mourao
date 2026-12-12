@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de Patrocinadores e Parceiros – Campo Mourão e Região</title>
+<meta name="description" content="Contatos dos patrocinadores e parceiros de Campo Mourão e região: WhatsApp, telefone, endereço e QR Code do guia.">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+<style>
+:root{
+  --bg:#f6f4ef; --surface:#ffffff; --ink:#1c1a17; --muted:#68635a; --border:#e3ded3;
+  --accent:#1b7a43; --accent-ink:#ffffff; --focus:#1b5fd1;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#141311; --surface:#1d1c19; --ink:#f2efe9; --muted:#a8a297; --border:#34312b;
+    --accent:#23a058;
+  }
+}
+[hidden]{display:none !important}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size:16px; line-height:1.5; -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+.topo{padding:24px 0 8px;text-align:left}
+h1{font-size:26px;font-weight:800;line-height:1.2;margin:0 0 4px;text-wrap:balance}
+@media (min-width:640px){h1{font-size:32px}}
+.sub{margin:0;color:var(--muted)}
+.instrucao{margin:12px 0 0;text-wrap:pretty}
+main{padding-bottom:8px}
+.lista{display:grid;gap:12px;margin-top:16px}
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;
+  min-width:0;break-inside:avoid;page-break-inside:avoid;
+}
+.topo-card{display:flex;align-items:center;gap:14px;min-width:0}
+.logo{flex:0 0 104px;width:104px;height:74px;border-radius:10px;object-fit:cover;display:block;
+  box-shadow:0 0 0 1px var(--border)}
+.topo-card .info{min-width:0}
+.cab{display:flex;align-items:flex-start;gap:8px;min-width:0}
+.ordem{
+  flex:0 0 24px;width:24px;height:24px;margin-top:-1px;border-radius:50%;border:1px solid var(--border);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:700;color:var(--muted);
+}
+.nome{font-size:18px;font-weight:700;line-height:1.25;margin:0;overflow-wrap:anywhere}
+.segmento{margin:4px 0 0;color:var(--muted);text-wrap:pretty;font-size:15px;line-height:1.35}
+.obs{
+  display:inline-block;margin:8px 0 0;font-size:13px;line-height:1.4;padding:2px 10px;
+  border:1px solid var(--border);border-radius:999px;text-wrap:pretty;
+}
+.endereco,.tel{margin:8px 0 0;text-wrap:pretty;overflow-wrap:anywhere}
+.linha-extra{margin:2px 0 0;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+.pendente{color:var(--muted);font-style:italic}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;
+  padding:10px 14px;border-radius:10px;border:1px solid var(--border);
+  background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;
+  font-family:inherit;cursor:pointer;
+}
+.btn-wa{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:focus-visible,.page-link:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.contrib{
+  margin-top:24px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;
+}
+h2.secao{font-size:20px;font-weight:700;line-height:1.25;margin:0 0 8px}
+.contrib p{margin:0 0 8px;text-wrap:pretty}
+.contrib ul{margin:0;padding-left:20px}
+.qr-sec{
+  margin-top:24px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;
+  break-inside:avoid;page-break-inside:avoid;
+}
+.qr-area{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.qr-box{background:#ffffff;padding:16px;border-radius:8px;line-height:0;max-width:100%}
+#qr{width:240px;height:240px;min-height:240px}
+#qr canvas,#qr img{display:block;width:240px;height:240px}
+.qr-msg{margin:0;line-height:1.4;color:#1c1a17;width:240px;text-wrap:pretty}
+.url{margin:0;overflow-wrap:anywhere}
+.page-link{color:var(--ink)}
+.qr-acoes{display:flex;flex-wrap:wrap;gap:8px}
+.feedback{min-height:1.5em;margin:0;color:var(--accent);font-weight:600}
+footer{margin:24px 0 32px;font-size:13px;color:var(--muted)}
+@media (max-width:360px){.logo{flex-basis:84px;width:84px;height:60px}}
+@media print{
+  body{background:#ffffff;color:#000000}
+  .wrap{max-width:none;padding:0}
+  .btn,.acoes,.qr-acoes,.feedback{display:none !important}
+  .card,.qr-sec,.contrib{break-inside:avoid;page-break-inside:avoid;border-color:#999999}
+  .card{background:#ffffff}
+  .qr-sec,.contrib{background:#ffffff}
+  .pendente{color:#555555}
+  .obs{border-color:#999999}
+  .muted,.sub,.segmento,.linha-extra,footer{color:#333333}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topo">
+    <h1>Guia de Patrocinadores e Parceiros</h1>
+    <p class="sub">Campo Mourão e região</p>
+    <p class="instrucao">Toque em WhatsApp para falar direto com cada patrocinador.</p>
+  </header>
+
+  <main>
+    <div id="lista" class="lista"></div>
+
+    <section class="contrib" aria-labelledby="h-contrib">
+      <h2 class="secao" id="h-contrib">Contribuições</h2>
+      <p>Agradecemos também a quem contribuiu:</p>
+      <ul id="contrib"></ul>
+    </section>
+
+    <section class="qr-sec" aria-labelledby="h-qr">
+      <h2 class="secao" id="h-qr">QR Code deste guia</h2>
+      <div class="qr-area">
+        <div class="qr-box">
+          <div id="qr"></div>
+          <p class="qr-msg" id="qr-msg" hidden>Não foi possível gerar o QR Code agora. Use o link abaixo.</p>
+        </div>
+        <p class="url"><a class="page-link" id="page-link" href="https://mruniverse.github.io/patrocinadores-campo-mourao/"></a></p>
+        <div class="qr-acoes" id="qr-acoes">
+          <a class="btn" href="#" id="btn-png" role="button">Baixar QR Code (PNG)</a>
+          <a class="btn" href="#" id="btn-copiar" role="button">Copiar link</a>
+          <a class="btn" href="#" id="btn-share" role="button" hidden>Compartilhar</a>
+          <a class="btn" href="#" id="btn-vcf-todos" role="button">Baixar todos os contatos (.vcf)</a>
+        </div>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Campo Mourão&nbsp;–&nbsp;PR · Guia atualizado em dezembro&nbsp;de&nbsp;2026</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const PAGE_URL = "https://mruniverse.github.io/patrocinadores-campo-mourao/";
+const MSG_WA = "Olá! Vi o contato de vocês no Guia de Patrocinadores de Campo Mourão.";
+
+const PATROCINADORES = [
+  {ordem:1, logo:"logos/cerne.jpg", nome:"Cerne Espetaria", segmento:"Espetaria · parrilla argentina", observacao:"Inauguração em breve", endereco:"Av. Capitão Índio Bandeira, 741 – Sala 104 – Centro, Campo Mourão – PR", maps_query:"Av. Capitão Índio Bandeira, 741, Centro, Campo Mourão - PR", maps_url:null, whatsapp:"5544991054986", telefone_exibicao:"(44) 99105-4986", telefone_extra:null, fixo:null, instagram:"cerne.espetaria", site:null},
+  {ordem:2, logo:"logos/eder.jpg", nome:"Éder Barbearia", segmento:"Barbearia", observacao:null, endereco:"Jardim Gutierres, Campo Mourão – PR [completar rua e número]", maps_query:null, maps_url:"https://maps.google.com/?cid=3637337308840226925", whatsapp:"5544998791560", telefone_exibicao:"(44) 99879-1560", telefone_extra:null, fixo:null, instagram:null, site:null},
+  {ordem:3, logo:"logos/geofarm.jpg", nome:"Geofarm Consultoria Ambiental", segmento:"Consultoria ambiental e imóveis rurais", observacao:null, endereco:"Av. Afonso Botelho, 516 – Centro, Campo Mourão – PR", maps_query:"Geofarm Consultoria Ambiental, Av. Afonso Botelho, 516, Campo Mourão - PR", maps_url:null, whatsapp:"5544999056568", telefone_exibicao:"(44) 99905-6568", telefone_extra:"(44) 99139-9222", fixo:null, instagram:"geofarm.engenharia", site:"https://geofarm.eng.br/"},
+  {ordem:4, logo:"logos/emanart.jpg", nome:"EA Emanart Personalizados", segmento:"Personalizados e brindes", observacao:null, endereco:"Campo Mourão – PR [completar rua e número]", maps_query:null, maps_url:null, whatsapp:null, telefone_exibicao:"[preencher]", telefone_extra:null, fixo:null, instagram:"emanartpersonalizados", site:null},
+  {ordem:5, logo:"logos/tomadon.jpg", nome:"Advocacia Tomadon", segmento:"Aposentadorias e benefícios do INSS", observacao:"Atende em Campo Mourão e Peabiru", endereco:"Rua Pitanga, 776 – Centro, Campo Mourão – PR", maps_query:"Advocacia Tomadon, Rua Pitanga, 776, Campo Mourão - PR", maps_url:null, whatsapp:"5544998189598", telefone_exibicao:"(44) 99818-9598", telefone_extra:null, fixo:null, instagram:"advocacia_tomadon", site:null},
+  {ordem:6, logo:"logos/99oticas.jpg", nome:"99 Óticas Preço Único", segmento:"Ótica — armações e óculos de sol por R$ 99", observacao:null, endereco:"Av. Manoel Mendes de Camargo, 1187 – Sala C – Centro, Campo Mourão – PR", maps_query:"99 Óticas Campo Mourão, Av. Manoel Mendes de Camargo, 1187, Campo Mourão - PR", maps_url:null, whatsapp:"5544997067523", telefone_exibicao:"(44) 99706-7523", telefone_extra:null, fixo:null, instagram:"99oticascampomourao", site:null},
+  {ordem:7, logo:"logos/campohouse.jpg", nome:"CampoHouse Imóveis", segmento:"Imobiliária · CRECI J-10349", observacao:"Atendimento com Sidinei", endereco:"Av. Presidente Kennedy, 579 – Sala 08 – Jardim Lar Paraná, Campo Mourão – PR", maps_query:"Av. Presidente Kennedy, 579, Jardim Lar Paraná, Campo Mourão - PR", maps_url:null, whatsapp:"5544988277062", telefone_exibicao:"(44) 98827-7062", telefone_extra:null, fixo:"(44) 3202-0110", instagram:"campohouseimoveis", site:null},
+  {ordem:8, logo:"logos/heluz.jpg", nome:"Heluz Presentes & Acessórios", segmento:"Presentes e acessórios", observacao:null, endereco:"R. Harrison José Borges, 1239 – Centro, Campo Mourão – PR", maps_query:"Heluz Presente e Acessórios, R. Harrison José Borges, 1239, Campo Mourão - PR", maps_url:null, whatsapp:"5544997572401", telefone_exibicao:"(44) 99757-2401", telefone_extra:null, fixo:null, instagram:null, site:null},
+  {ordem:9, logo:"logos/dcore.jpg", nome:"DCore Móveis Planejados", segmento:"Móveis planejados", observacao:"Atendimento com Vanderley", endereco:"Rod. Perimetral Tancredo Almeida Neves, 835 – Bela Vista, Campo Mourão – PR", maps_query:"DCORE Móveis Planejados, Rodovia Perimetral Tancredo Almeida Neves, 835, Campo Mourão - PR", maps_url:null, whatsapp:"5544998730084", telefone_exibicao:"(44) 99873-0084", telefone_extra:null, fixo:null, instagram:"dcoremoveisplanejados_cm", site:null}
+];
+
+const CONTRIBUICOES = [
+  "Lucas Pontes e família",
+  "Paulo e família",
+  "Marcos e família"
+];
+
+/* ---------- utilitários ---------- */
+function esc(s){
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+}
+function semQuebra(s){
+  // evita linhas que começam com "– PR" ou "C – Centro"
+  return String(s).replace(/ – PR\b/g, '\u00a0–\u00a0PR').replace(/Sala (\w+)/g, 'Sala\u00a0$1');
+}
+function comPendente(s){
+  return esc(semQuebra(s)).replace(/\[[^\]]+\]/g, m => '<span class="pendente">' + m + '</span>');
+}
+function soDigitos(s){ return String(s || '').replace(/\D/g, ''); }
+function slug(s){
+  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+          .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+function vEsc(s){
+  return String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+}
+function semColchetes(s){
+  return String(s || '').replace(/\[[^\]]*\]/g, '').replace(/\s+/g, ' ')
+           .replace(/\s*[–-]\s*$/, '').replace(/\s+,/g, ',').trim();
+}
+function foneInternacional(s){
+  const d = soDigitos(s);
+  return (d.startsWith('55') && d.length > 11) ? '+' + d : '+55' + d;
+}
+function vcard(p){
+  const L = ['BEGIN:VCARD', 'VERSION:3.0', 'FN:' + vEsc(p.nome), 'ORG:' + vEsc(p.nome)];
+  if (p.whatsapp) L.push('TEL;TYPE=CELL:+' + soDigitos(p.whatsapp));
+  if (p.fixo) L.push('TEL;TYPE=WORK:' + foneInternacional(p.fixo));
+  const end = semColchetes(p.endereco);
+  if (end) L.push('ADR;TYPE=WORK:' + ['', '', vEsc(end), '', '', '', ''].join(';'));
+  if (p.segmento) L.push('NOTE:' + vEsc(p.segmento));
+  if (p.instagram) L.push('URL:https://www.instagram.com/' + p.instagram + '/');
+  L.push('END:VCARD');
+  return L.join('\r\n') + '\r\n';
+}
+function baixar(nomeArq, conteudo, tipo){
+  const url = URL.createObjectURL(new Blob([conteudo], {type: tipo}));
+  const a = document.createElement('a');
+  a.href = url; a.download = nomeArq;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+let fbTimer = null;
+function feedback(texto){
+  const el = document.getElementById('feedback');
+  el.textContent = texto;
+  clearTimeout(fbTimer);
+  fbTimer = setTimeout(() => { el.textContent = ''; }, 2000);
+}
+
+/* ---------- renderização ---------- */
+function acoesDe(p){
+  const b = [];
+  const nome = esc(p.nome);
+  if (p.whatsapp){
+    const txt = encodeURIComponent(MSG_WA);
+    b.push(`<a class="btn btn-wa" href="https://wa.me/${p.whatsapp}?text=${txt}" target="_blank" rel="noopener" aria-label="WhatsApp: ${nome}">WhatsApp</a>`);
+    b.push(`<a class="btn" href="tel:+${p.whatsapp}" aria-label="Ligar para ${nome}">Ligar</a>`);
+  }
+  let mapa = null;
+  if (p.maps_url) mapa = p.maps_url;
+  else if (p.maps_query) mapa = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.maps_query);
+  if (mapa) b.push(`<a class="btn" href="${esc(mapa)}" target="_blank" rel="noopener" aria-label="Como chegar até ${nome}">Como chegar</a>`);
+  if (p.instagram) b.push(`<a class="btn" href="https://www.instagram.com/${esc(p.instagram)}/" target="_blank" rel="noopener" aria-label="Instagram de ${nome}">Instagram</a>`);
+  if (p.site) b.push(`<a class="btn" href="${esc(p.site)}" target="_blank" rel="noopener" aria-label="Site de ${nome}">Site</a>`);
+  if (p.whatsapp) b.push(`<a class="btn" href="#" data-vcf="${p.ordem}" aria-label="Salvar contato de ${nome}">Salvar contato</a>`);
+  return b.join('');
+}
+function cartao(p){
+  const acoes = acoesDe(p);
+  const nomeId = 'p' + p.ordem;
+  return `<article class="card" aria-labelledby="${nomeId}">
+  <div class="topo-card">
+    ${p.logo ? `<img class="logo" src="${esc(p.logo)}" alt="Logo ${esc(p.nome)}" width="104" height="74" loading="lazy">` : ''}
+    <div class="info">
+      <div class="cab"><span class="ordem" aria-hidden="true">${p.ordem}</span><h2 class="nome" id="${nomeId}">${esc(p.nome)}</h2></div>
+      <p class="segmento">${comPendente(p.segmento)}</p>
+    </div>
+  </div>
+  ${p.observacao ? `<p class="obs">${comPendente(p.observacao)}</p>` : ''}
+  ${p.endereco ? `<p class="endereco">${comPendente(p.endereco)}</p>` : ''}
+  ${p.telefone_exibicao ? `<p class="tel">${p.whatsapp ? 'WhatsApp/telefone: ' : 'Telefone: '}${comPendente(p.telefone_exibicao)}</p>` : ''}
+  ${p.telefone_extra ? `<p class="linha-extra">Outro: ${comPendente(p.telefone_extra)}</p>` : ''}
+  ${p.fixo ? `<p class="linha-extra">Fixo: ${comPendente(p.fixo)}</p>` : ''}
+  ${acoes ? `<div class="acoes">${acoes}</div>` : ''}
+</article>`;
+}
+function renderLista(){
+  document.getElementById('lista').innerHTML = PATROCINADORES.map(cartao).join('');
+}
+function renderContribuicoes(){
+  document.getElementById('contrib').innerHTML = CONTRIBUICOES.map(n => `<li>${esc(n)}</li>`).join('');
+}
+
+/* ---------- QR e ações ---------- */
+let qrCanvas = null;
+function iniciarQR(){
+  const box = document.getElementById('qr');
+  const msg = document.getElementById('qr-msg');
+  const btnPng = document.getElementById('btn-png');
+  try {
+    if (typeof QRCode === 'undefined') throw new Error('qrcodejs indisponível');
+    new QRCode(box, {
+      text: PAGE_URL, width: 240, height: 240,
+      colorDark: '#000000', colorLight: '#ffffff',
+      correctLevel: QRCode.CorrectLevel.M
+    });
+    box.querySelectorAll('img').forEach(i => { i.style.display = 'none'; });
+    qrCanvas = box.querySelector('canvas');
+    if (!qrCanvas) throw new Error('sem canvas');
+  } catch (e) {
+    qrCanvas = null;
+    box.hidden = true;
+    msg.hidden = false;
+    btnPng.hidden = true;
+  }
+}
+function baixarPNG(){
+  if (!qrCanvas) return;
+  const pad = 24;
+  const c = document.createElement('canvas');
+  c.width = qrCanvas.width + pad * 2;
+  c.height = qrCanvas.height + pad * 2;
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#ffffff';
+  ctx.fillRect(0, 0, c.width, c.height);
+  ctx.drawImage(qrCanvas, pad, pad);
+  c.toBlob(blob => {
+    if (!blob) return;
+    baixar('qrcode-patrocinadores-campo-mourao.png', blob, 'image/png');
+  }, 'image/png');
+}
+async function copiarLink(){
+  let ok = false;
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(PAGE_URL);
+      ok = true;
+    }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    const t = document.createElement('textarea');
+    t.value = PAGE_URL;
+    t.setAttribute('readonly', '');
+    t.style.position = 'fixed';
+    t.style.opacity = '0';
+    document.body.appendChild(t);
+    t.select();
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    t.remove();
+  }
+  feedback(ok ? 'Link copiado!' : 'Não foi possível copiar. Selecione e copie o link.');
+}
+function baixarTodosVcf(){
+  const todos = PATROCINADORES.filter(p => p.whatsapp).map(vcard).join('');
+  baixar('patrocinadores-campo-mourao.vcf', todos, 'text/vcard;charset=utf-8');
+}
+
+function init(){
+  document.getElementById('page-link').href = PAGE_URL;
+  document.getElementById('page-link').textContent = PAGE_URL;
+
+  renderLista();
+  renderContribuicoes();
+  iniciarQR();
+
+  document.getElementById('btn-png').addEventListener('click', e => { e.preventDefault(); baixarPNG(); });
+  document.getElementById('btn-copiar').addEventListener('click', e => { e.preventDefault(); copiarLink(); });
+  document.getElementById('btn-vcf-todos').addEventListener('click', e => { e.preventDefault(); baixarTodosVcf(); });
+
+  const btnShare = document.getElementById('btn-share');
+  if (navigator.share) {
+    btnShare.hidden = false;
+    btnShare.addEventListener('click', e => {
+      e.preventDefault();
+      navigator.share({
+        title: 'Guia de Patrocinadores e Parceiros',
+        text: 'Guia de Patrocinadores e Parceiros – Campo Mourão e região',
+        url: PAGE_URL
+      }).catch(() => {});
+    });
+  }
+
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-vcf]');
+    if (!a) return;
+    e.preventDefault();
+    const p = PATROCINADORES.find(x => String(x.ordem) === a.getAttribute('data-vcf'));
+    if (p) baixar(slug(p.nome) + '.vcf', vcard(p), 'text/vcard;charset=utf-8');
+  });
+}
+init();
+</script>
+</body>
+</html>
